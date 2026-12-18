@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'id.maroonlink'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'id.maroonlink'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // GANTI dengan URL server Anda
+        buildConfigField 'String', 'APP_URL', '"http://welper.web.id:3128"'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
